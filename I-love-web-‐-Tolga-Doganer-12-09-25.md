@@ -23,3 +23,5 @@ Tips:
 - geniet tijdens het bouwen
 - door bouwen leer je het meest
 - blijf leren
+- veregeet bewijsslast niet
+- stel vragen aan mede-studenten
