@@ -1,5 +1,4 @@
 Hoe maak je een product dat echt aansluit bij de wensen van de opdrachtgever.
-Don't be lazy don't be boring.
 
 ## Wie ben ik?
 
@@ -49,8 +48,14 @@ Code Setup
 
 Hoe blijf je nerder?
 - personal playground
- - experimenten in vrije tijd
+- experimenten in vrije tijd
+- blogs/rss
+- inspo uit posters/art
+- blijf elkaar challengen
 
+Caroussel
+- Je hoeft niet altijd een carroussel te gebruiken
+voorbeeld van hoe het anders kan: https://aresluna.org/the-hardest-working-font-in-manhattan/
 
-
+Don't be lazy don't be boring.
 
